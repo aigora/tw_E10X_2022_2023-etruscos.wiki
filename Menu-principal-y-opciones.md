@@ -14,10 +14,11 @@ consumo total de un mes especifico y salir como se muestra en la imagen a contin
 
 ![image](https://github.com/aigora/tw_E10X_2022_2023-etruscos/assets/79969759/14e9a86e-9186-472c-af55-c4a8f924cdc7)
 
-#### 1. Comparar dos fechas
+#### 1.1. Comparar dos fechas
 El programa te pide que elijas las fechas que quieras comparar y una vez elegidas ejecuta la función que compara dos fechas
-#### 2. Consumo total de un mes especifico
-#### 3. Salir
+#### 1.2. Consumo total de un mes especifico
+#### 1.3. Salir
+Al elegir esta opción introduciendo un 3 por teclado, el programa vuelve al menú principal
 
 ### 2. Tipo de energía
 
@@ -29,19 +30,39 @@ El usuario deberá introducir el número correspondiente a la energía que quier
 
 ![image](https://github.com/aigora/tw_E10X_2022_2023-etruscos/assets/79969759/8d321ca1-42b4-489f-8136-59e33285b14c)
 
+#### 2.1.-Media mensual de gastos
+Tras haber elegido una energia, al introducir un 1 por teclado, el programa imprimirá le media mensual gastada de ese tipo de energía. Lo hará ejecutando la función _"media_mensual(opcion_energia, registros)"_
+#### 2.2.-Comparar 2 energias
+#### 2.3.-Mostrar datos
+Tras haber elegido una energia, al introducir un 3 por teclado, el programa imprimira los datos de energía gastada en cada mes en los años 2021 y 2022. Lo hará ejecutando la función _"mostrar_datos_numericos(nombre_archivo, opcion_energia)"_
+#### 2.4.-Mes y año de menor gasto
+Tras haber elegido una energia, al introducir un 4 por teclado, el programa imprimira en pantalla el mes y 
+#### 2.5.-Mes y año de mayor gasto
+Tras haber elegido una energia, al introducir un 5 por teclado, el programa imprimira en pantalla el mes y 
+#### 2.6.-Salir
+Al elegir esta opción introduciendo un 6 por teclado, el programa vuelve al menú principal
+
 ### 3. Año
 Esta opcion se iniciara cuando el usuario pulse el numero 3 en el teclado. Una vez iniciada aparecera en pantalla un menú con las siguientes 8 opciones: ordenar los meses en funcion de cuando se gasta mas, energias ordenadas de mayor a menor en funcion del gasto en el año 2021, media de gastos del año 2021, mes con mayor consumo en el año 2021, energias ordenadas de mayor a menor en funcion del gasto en el año 2022, media de gastos del año 2022, mes con mayor consumo en el año 2022 y salir. Se muestra en la siguiente imagen como se ve en pantalla.
 
 ![image](https://github.com/aigora/tw_E10X_2022_2023-etruscos/assets/79969759/833d1e24-1b05-4dc1-a4d0-122622e7ac61)
 
-#### 1.-Ordenar los meses en funcion de cuando se gasta mas
-#### 2.-Energias ordenadas de mayor a menor en funcion del gasto en el año 2021
-#### 3.-Media de gastos del año 2021
-#### 4.-Mes con mayor consumo en el año 2021
-#### 5.-Energias ordenadas de mayor a menor en funcion del gasto en el año 2022
-#### 6.-Media de gastos del año 2022
-#### 7.-Mes con mayor consumo en el año 2022
-#### 8.-Salir
+#### 3.1.-Ordenar los meses en función de cuando se gasta mas
+Al introducir un 1 por teclado, el programa ejecuta la función _"mostrar_meses("generacion_por_tecnologias_21_22_puntos_simplificado.csv")"_ y muestra por pantalla ordenados de mayor a menor por gasto energético, los meses de los años 2021 y 2022 con su respectivo gasto total al lado.
+#### 3.2.-Energias ordenadas de mayor a menor en función del gasto en el año 2021
+Al introducir un 2 por teclado, el programa ejecuta la función _"Energiaconsumida2021(nombre_archivo)"_ que muestra por pantalla en un orden descendiente de mayor a menor, que energías han sido mas utilizadas en el año 2021
+#### 3.3.-Media de gastos del año 2021
+Al introducir un 3 por teclado, el programa ejecuta la función _"calcularMediaGasto2021()"_ que calcula cual ha sido la media de gasto de energía del 2021
+#### 3.4.-Mes con mayor consumo en el año 2021
+Al introducir un 4 por teclado, el programa ejecuta la función _"MesConMayorConsumo2021()"_ que calcula en que mes de 2021 ha habido un mayor consumo de energía
+#### 3.5.-Energias ordenadas de mayor a menor en función del gasto en el año 2022
+Al introducir un 5 por teclado, el programa ejecuta la función _"Energiaconsumida2022(nombre_archivo)"_ que muestra por pantalla en un orden descendiente de mayor a menor, que energías han sido mas utilizadas en el año 2022
+#### 3.6.-Media de gastos del año 2022
+Al introducir un 6 por teclado, el programa ejecuta la función _"calcularMediaGasto2022()"_ que calcula cual ha sido la media de gasto de energía del 2022
+#### 3.7.-Mes con mayor consumo en el año 2022
+Al introducir un 7 por teclado, el programa ejecuta la función _"MesConMayorConsumo2022()"_ que calcula en que mes de 2022 ha habido un mayor consumo de energía 
+#### 3.8.-Salir
+Al elegir esta opción introduciendo un 8 por teclado, el programa vuelve al menú principal
  
 
 
