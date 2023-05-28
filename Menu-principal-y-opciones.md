@@ -33,15 +33,17 @@ Esta opcion se iniciara cuando el usuario pulse el numero 2 en el teclado. Una v
 
 ![image](https://github.com/aigora/tw_E10X_2022_2023-etruscos/assets/79969759/48ed1d97-a0d5-43f7-b786-e673b9118580)
 
-El usuario deberá introducir el número correspondiente a la energía que quiera analiza. Una vez elegida la energía accedera a un menú con las siguientes 6 opciones: Media mensual de gastos, comparar 2 energías, mostrar datos, mes y año de menor gasto, mes y año de mayor gasto y salir, como se muestra en la imagen a continuación.
+El usuario deberá introducir el número correspondiente a la energía que quiera analiza. Una vez elegida la energía accedera a un menú con las siguientes 6 opciones: mostrar datos, media mensual de gastos, comparar dos energías, mes y año de menor gasto, mes y año de mayor gasto y salir, como se muestra en la imagen a continuación.
 
-![image](https://github.com/aigora/tw_E10X_2022_2023-etruscos/assets/79969759/8d321ca1-42b4-489f-8136-59e33285b14c)
+![image](https://github.com/aigora/tw_E10X_2022_2023-etruscos/assets/79969759/98bb7e66-e664-49d8-977b-76916973a017)
 
-#### 2.1.-Media mensual de gastos
-Tras haber elegido una energia, al introducir un 1 por teclado, el programa imprimirá le media mensual gastada de ese tipo de energía. Lo hará ejecutando la función _"media_mensual(opcion_energia, registros)"_
-#### 2.2.-Comparar 2 energias
-#### 2.3.-Mostrar datos
+
+#### 2.1.-Mostrar datos
 Tras haber elegido una energia, al introducir un 3 por teclado, el programa imprimira los datos de energía gastada en cada mes en los años 2021 y 2022. Lo hará ejecutando la función _"mostrar_datos_numericos(nombre_archivo, opcion_energia)"_
+#### 2.2.-Media mensual de gastos
+Tras haber elegido una energia, al introducir un 1 por teclado, el programa imprimirá le media mensual gastada de ese tipo de energía. Lo hará ejecutando la función _"media_mensual(opcion_energia, registros)"_
+#### 2.3.-Comparar dos energias
+Tras haber elegido una energia, al introducir un 3 por teclado, el programa te preguntará con que otra energia de la lista quieres comparar la elegida y te pedira que introduzcas su número correpondiente. Una vez introducido te imprimira en la consola los GWh consumidos por cada energía elegida
 #### 2.4.-Mes y año de menor gasto
 Tras haber elegido una energia, al introducir un 4 por teclado, el programa imprimira en pantalla el mes con menor gasto e imprimira tambien el gasto asociado. Para ello utiliza una funcion denominada _"mes_min(opcion_energia,registros)"_
 #### 2.5.-Mes y año de mayor gasto
