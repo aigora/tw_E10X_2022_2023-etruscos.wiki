@@ -14,6 +14,11 @@ consumo total de un mes especifico y salir como se muestra en la imagen a contin
 
 ![image](https://github.com/aigora/tw_E10X_2022_2023-etruscos/assets/79969759/14e9a86e-9186-472c-af55-c4a8f924cdc7)
 
+#### 1. Comparar dos fechas
+El programa te pide que elijas las fechas que quieras comparar y una vez elegidas ejecuta la función que compara dos fechas
+#### 2. Consumo total de un mes especifico
+#### 3. Salir
+
 ### 2. Tipo de energía
 
 Esta opcion se iniciara cuando el usuario pulse el numero 2 en el teclado. Una vez iniciada aparecera en pantalla todos los tipos de energía que se analizan como muestra la siguiente imagen 
@@ -28,6 +33,15 @@ El usuario deberá introducir el número correspondiente a la energía que quier
 Esta opcion se iniciara cuando el usuario pulse el numero 3 en el teclado. Una vez iniciada aparecera en pantalla un menú con las siguientes 8 opciones: ordenar los meses en funcion de cuando se gasta mas, energias ordenadas de mayor a menor en funcion del gasto en el año 2021, media de gastos del año 2021, mes con mayor consumo en el año 2021, energias ordenadas de mayor a menor en funcion del gasto en el año 2022, media de gastos del año 2022, mes con mayor consumo en el año 2022 y salir. Se muestra en la siguiente imagen como se ve en pantalla.
 
 ![image](https://github.com/aigora/tw_E10X_2022_2023-etruscos/assets/79969759/833d1e24-1b05-4dc1-a4d0-122622e7ac61)
+
+#### 1.-Ordenar los meses en funcion de cuando se gasta mas
+#### 2.-Energias ordenadas de mayor a menor en funcion del gasto en el año 2021
+#### 3.-Media de gastos del año 2021
+#### 4.-Mes con mayor consumo en el año 2021
+#### 5.-Energias ordenadas de mayor a menor en funcion del gasto en el año 2022
+#### 6.-Media de gastos del año 2022
+#### 7.-Mes con mayor consumo en el año 2022
+#### 8.-Salir
  
 
 
