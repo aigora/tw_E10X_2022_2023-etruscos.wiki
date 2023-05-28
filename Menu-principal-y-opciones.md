@@ -15,8 +15,15 @@ consumo total de un mes especifico y salir como se muestra en la imagen a contin
 ![image](https://github.com/aigora/tw_E10X_2022_2023-etruscos/assets/79969759/14e9a86e-9186-472c-af55-c4a8f924cdc7)
 
 #### 1.1. Comparar dos fechas
-El programa te pide que elijas las fechas que quieras comparar y una vez elegidas ejecuta la función que compara dos fechas
+El programa al intriducir un 1 te imprime un menu con las fechas numeradas del 1 al 24 y te pide que elijas dos metiendo su numero correspondiente, despues te imprime por pantalla el consumo total de cada uno de los meses seleccionados. Esto lo hace mediante la funcion _"calcularConsumo(registros, fecha1 - 1, fecha2 - 1)"_
 #### 1.2. Consumo total de un mes especifico
+El programa al intriducir un 2 te imprime un menu con las fechas numeradas del 1 al 24 y te pide que elijas una introduciendo su numero correspondiente, despues te imprime por pantalla el consumo total del mese seleccionado. Esto lo hace mediante la funcion _"calcularConsumoTotal(registros, fechaSeleccionada)"_
+
+Foto de la tabla de fechas que imprime el programa:
+
+![image](https://github.com/aigora/tw_E10X_2022_2023-etruscos/assets/79969759/f86acfe4-b0e3-4393-9ccf-584373b335c4)
+
+
 #### 1.3. Salir
 Al elegir esta opción introduciendo un 3 por teclado, el programa vuelve al menú principal
 
@@ -36,9 +43,9 @@ Tras haber elegido una energia, al introducir un 1 por teclado, el programa impr
 #### 2.3.-Mostrar datos
 Tras haber elegido una energia, al introducir un 3 por teclado, el programa imprimira los datos de energía gastada en cada mes en los años 2021 y 2022. Lo hará ejecutando la función _"mostrar_datos_numericos(nombre_archivo, opcion_energia)"_
 #### 2.4.-Mes y año de menor gasto
-Tras haber elegido una energia, al introducir un 4 por teclado, el programa imprimira en pantalla el mes y 
+Tras haber elegido una energia, al introducir un 4 por teclado, el programa imprimira en pantalla el mes con menor gasto e imprimira tambien el gasto asociado. Para ello utiliza una funcion denominada _"mes_min(opcion_energia,registros)"_
 #### 2.5.-Mes y año de mayor gasto
-Tras haber elegido una energia, al introducir un 5 por teclado, el programa imprimira en pantalla el mes y 
+Tras haber elegido una energia, al introducir un 5 por teclado, el programa imprimira en pantalla el mes con mayor gasto e imprimira tambien el gasto asociado. Para ello utiliza una funcion denominada _"mes_max(opcion_energia,registros)"_ 
 #### 2.6.-Salir
 Al elegir esta opción introduciendo un 6 por teclado, el programa vuelve al menú principal
 
@@ -64,6 +71,7 @@ Al introducir un 7 por teclado, el programa ejecuta la función _"MesConMayorCon
 #### 3.8.-Salir
 Al elegir esta opción introduciendo un 8 por teclado, el programa vuelve al menú principal
  
+
 
 
 
