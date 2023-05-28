@@ -1,4 +1,4 @@
-Como se indica en el diagrama de flujo, lo primero q se ve al iniciar el programa es el menú principal, donde el usuario veras las 3 opciones que puede elegir. Las opciones que aparecen son fecha, tipo de energía y año. A continuacion se detallará que hace cada opción.
+Como se indica en el diagrama de flujo, lo primero q se ve al iniciar el programa es el menú principal, donde el usuario verá las 3 opciones que puede elegir. Las opciones que aparecen son fecha, tipo de energía y año. A continuacion se detallará que hace cada opción.
 
 # Menu principal
 
