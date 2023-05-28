@@ -43,7 +43,7 @@ Tras haber elegido una energia, al introducir un 3 por teclado, el programa impr
 #### 2.2.-Media mensual de gastos
 Tras haber elegido una energia, al introducir un 1 por teclado, el programa imprimirá le media mensual gastada de ese tipo de energía. Lo hará ejecutando la función _"media_mensual(opcion_energia, registros)"_
 #### 2.3.-Comparar dos energias
-Tras haber elegido una energia, al introducir un 3 por teclado, el programa te preguntará con que otra energia de la lista quieres comparar la elegida y te pedira que introduzcas su número correpondiente. Una vez introducido te imprimira en la consola los GWh consumidos por cada energía elegida
+Tras haber elegido una energia, al introducir un 3 por teclado, el programa te preguntará con que otra energia de la lista quieres comparar la elegida y te pedira que introduzcas su número correpondiente. Una vez introducido te imprimira en la consola los GWh consumidos por cada energía elegida. Para llevar a cabo esta acción el programa utiliza la función _"comparar_energias(opcion_energia, registros)"_
 #### 2.4.-Mes y año de menor gasto
 Tras haber elegido una energia, al introducir un 4 por teclado, el programa imprimira en pantalla el mes con menor gasto e imprimira tambien el gasto asociado. Para ello utiliza una funcion denominada _"mes_min(opcion_energia,registros)"_
 #### 2.5.-Mes y año de mayor gasto
